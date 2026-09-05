@@ -1,0 +1,4502 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 4016660,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 3440,
+    "dDurationMs": 4659,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಫೆಬ್ರವರಿಯಲ್ಲಿ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 5690,
+    "dDurationMs": 2409,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5700,
+    "dDurationMs": 5359,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನಮಸ್ಕಾರ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 8089,
+    "dDurationMs": 2970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 8099,
+    "dDurationMs": 2960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಶುಭೋದಯ",
+      "acAsrConf": 184
+    } ]
+  }, {
+    "tStartMs": 11629,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 11639,
+    "dDurationMs": 3021,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನಮಸ್ಕರಿಸಿ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 35120,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 35130,
+    "dDurationMs": 3439,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 63740,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 63750,
+    "dDurationMs": 5990,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 65950,
+    "dDurationMs": 3790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 65960,
+    "dDurationMs": 6180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಹನಾ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಿಟಿಯು",
+      "tOffsetMs": 1080,
+      "acAsrConf": 205
+    } ]
+  }, {
+    "tStartMs": 69730,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 69740,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನಿಮ್ಮ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬಗ್ಗೆ ",
+      "tOffsetMs": 333,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸಹಾನುಭೂತಿ ",
+      "tOffsetMs": 666,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇದೆ.",
+      "tOffsetMs": 999,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 72130,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 72140,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಹಾವೀರ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 80710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 80720,
+    "dDurationMs": 7420,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ರಿಷಭ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಾಯ್",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 83649,
+    "dDurationMs": 4491,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 83659,
+    "dDurationMs": 4481,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಓಂ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಶಾಂತಿ ",
+      "tOffsetMs": 740,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಶಾಂತಿ",
+      "tOffsetMs": 1480,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 138610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 138620,
+    "dDurationMs": 3960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪುಸ್ತಕ ",
+      "acAsrConf": 191
+    }, {
+      "utf8": "ಸ್ವರೂಪ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 181
+    } ]
+  }, {
+    "tStartMs": 141290,
+    "dDurationMs": 1290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 141300,
+    "dDurationMs": 4260,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಒಬ್ಬ ",
+      "acAsrConf": 225
+    }, {
+      "utf8": "ಸಂಗಾತಿ",
+      "tOffsetMs": 360,
+      "acAsrConf": 220
+    } ]
+  }, {
+    "tStartMs": 142570,
+    "dDurationMs": 2990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 142580,
+    "dDurationMs": 7320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಭಜನ್ ",
+      "acAsrConf": 187
+    }, {
+      "utf8": "ಆಕ್ರಮಣ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 199
+    } ]
+  }, {
+    "tStartMs": 145550,
+    "dDurationMs": 4350,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 145560,
+    "dDurationMs": 4340,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಎಂಟು ",
+      "acAsrConf": 188
+    }, {
+      "utf8": "ಬಾರಿ ",
+      "tOffsetMs": 1080,
+      "acAsrConf": 200
+    }, {
+      "utf8": "ಸಂವಾದ",
+      "tOffsetMs": 2160,
+      "acAsrConf": 200
+    } ]
+  }, {
+    "tStartMs": 170080,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 170090,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 206860,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 206870,
+    "dDurationMs": 3180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 214750,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 214760,
+    "dDurationMs": 3660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಿದ್ಧತೆ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇದೆ ",
+      "tOffsetMs": 680,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆದರೆ",
+      "tOffsetMs": 1360,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 225009,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 225019,
+    "dDurationMs": 3481,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇಂದಿನವರೆಗೂ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಡೆಯುತ್ತದೆ",
+      "tOffsetMs": 1300,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 237970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 237980,
+    "dDurationMs": 4319,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅವನು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಮಸ್ಕರಿಸಿದನು",
+      "tOffsetMs": 2080,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 247809,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 247819,
+    "dDurationMs": 4861,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ದೇವರ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹಾಡು.",
+      "tOffsetMs": 2200,
+      "acAsrConf": 184
+    } ]
+  }, {
+    "tStartMs": 292850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 292860,
+    "dDurationMs": 6839,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಉದಾಹರಣೆ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ರಾಮಾಯಣ ",
+      "tOffsetMs": 1919,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪ್ರಭಾವತಿ",
+      "tOffsetMs": 3838,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 303480,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 303490,
+    "dDurationMs": 3050,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 351090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 351100,
+    "dDurationMs": 3039,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 355430,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 355440,
+    "dDurationMs": 8479,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನೀವು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಾಮಿ ",
+      "tOffsetMs": 435,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಿಷ್ಪ್ರಯೋಜಕ ",
+      "tOffsetMs": 870,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಎಂದು ",
+      "tOffsetMs": 1305,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹೇಳುತ್ತೀರಿ.",
+      "tOffsetMs": 1740,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 359290,
+    "dDurationMs": 4629,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 359300,
+    "dDurationMs": 4619,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಘಾಟಿಯಾ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಗೀತೆ ",
+      "tOffsetMs": 713,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಉತ್ತರ ",
+      "tOffsetMs": 1426,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭವಿಷ್ಯ",
+      "tOffsetMs": 2139,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 385070,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 385080,
+    "dDurationMs": 3040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 419130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 419140,
+    "dDurationMs": 3040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 428350,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 428360,
+    "dDurationMs": 4740,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸ್ವಾಗತ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮತ್ತು ",
+      "tOffsetMs": 733,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಗುರಿ ",
+      "tOffsetMs": 1466,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮುಖ್ಯ",
+      "tOffsetMs": 2199,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 433809,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 433819,
+    "dDurationMs": 6241,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆರಂಭಿಕ ",
+      "acAsrConf": 223
+    }, {
+      "utf8": "ದೃಷ್ಟಿ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 223
+    } ]
+  }, {
+    "tStartMs": 436809,
+    "dDurationMs": 3251,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 436819,
+    "dDurationMs": 3241,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅಠಾವಲೆ ",
+      "acAsrConf": 216
+    }, {
+      "utf8": "ಮೇನ್",
+      "tOffsetMs": 1000,
+      "acAsrConf": 186
+    } ]
+  }, {
+    "tStartMs": 445330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 445340,
+    "dDurationMs": 4180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಮಯ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ದೆಹಲಿ.",
+      "tOffsetMs": 1180,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 508420,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 508430,
+    "dDurationMs": 3040,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 517329,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 517339,
+    "dDurationMs": 3181,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಭಾರತ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 520630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 520640,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಂತ್ರ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 524769,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 524779,
+    "dDurationMs": 3841,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಕಂಪನಗಳೊಂದಿಗೆ ",
+      "acAsrConf": 215
+    }, {
+      "utf8": "ಭಾರತ",
+      "tOffsetMs": 1661,
+      "acAsrConf": 215
+    } ]
+  }, {
+    "tStartMs": 533170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 533180,
+    "dDurationMs": 3180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಾನಸ ",
+      "acAsrConf": 204
+    }, {
+      "utf8": "ಸರೋವರ ",
+      "tOffsetMs": 500,
+      "acAsrConf": 215
+    }, {
+      "utf8": "ದೆಹಲಿ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 215
+    } ]
+  }, {
+    "tStartMs": 549769,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 549779,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಹೈದರಾಬಾದ್",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 586850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 586860,
+    "dDurationMs": 3020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಭಾರತೀಯ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ತಮಿಳು",
+      "tOffsetMs": 720,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 599330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 599340,
+    "dDurationMs": 6860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 623100,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 623110,
+    "dDurationMs": 3049,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 714560,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 714570,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 723130,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 723140,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಲಿಮಿಟೆಡ್ ",
+      "acAsrConf": 196
+    }, {
+      "utf8": "ಲಿಮಿಟೆಡ್",
+      "tOffsetMs": 1000,
+      "acAsrConf": 196
+    } ]
+  }, {
+    "tStartMs": 738710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 738720,
+    "dDurationMs": 6559,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಥುರಾ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮಥುರಾ ",
+      "tOffsetMs": 647,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸಾರ್ವಜನಿಕರು ",
+      "tOffsetMs": 1294,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಒಂದು ",
+      "tOffsetMs": 1941,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಭರಣವಾಗಲು ",
+      "tOffsetMs": 2588,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸಾಧ್ಯವಾಗುತ್ತದೆ.",
+      "tOffsetMs": 3235,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 742310,
+    "dDurationMs": 2969,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 742320,
+    "dDurationMs": 2959,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಹಾಯಕ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅರಣ್ಯ ",
+      "tOffsetMs": 390,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಂಚೆಚೀಟಿ",
+      "tOffsetMs": 780,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 752690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 752700,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಾಂಕೇತಿಕ",
+      "acAsrConf": 183
+    } ]
+  }, {
+    "tStartMs": 779530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 779540,
+    "dDurationMs": 3660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಎಕ್ಸ್‌ಪ್ರೆಸ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸಾಯುತ್ತಿತ್ತು",
+      "tOffsetMs": 1479,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 792440,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 792450,
+    "dDurationMs": 3189,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 823580,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 823590,
+    "dDurationMs": 5210,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 825790,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 825800,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಗೋಪಾಲ್ ",
+      "acAsrConf": 204
+    }, {
+      "utf8": "ಗೋಪಾಲ್",
+      "tOffsetMs": 1000,
+      "acAsrConf": 204
+    } ]
+  }, {
+    "tStartMs": 853430,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 853440,
+    "dDurationMs": 5480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಕಾಮದ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ದೇಶ್ ",
+      "tOffsetMs": 360,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಜೈನ್ ",
+      "tOffsetMs": 720,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅದನ್ನು ",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಧ್ಯಯನ ",
+      "tOffsetMs": 1440,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮಾಡಲು ",
+      "tOffsetMs": 1800,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬಂದಿದ್ದರೆ, ",
+      "tOffsetMs": 2160,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅವರು ",
+      "tOffsetMs": 2520,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇಲ್ಲಿಗೆ ",
+      "tOffsetMs": 2880,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬರುತ್ತಿದ್ದರು.",
+      "tOffsetMs": 3240,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 867250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 867260,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇವೆ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 872350,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 872360,
+    "dDurationMs": 7740,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇಲ್ಲ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇಲ್ಲ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 875170,
+    "dDurationMs": 4930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 875180,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನೀವು ",
+      "acAsrConf": 217
+    }, {
+      "utf8": "ಕೂಡ ",
+      "tOffsetMs": 685,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಒಂದು ",
+      "tOffsetMs": 1370,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ದೊಡ್ಡ ",
+      "tOffsetMs": 2055,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಭರಣ,",
+      "tOffsetMs": 2740,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 882730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 882740,
+    "dDurationMs": 7260,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂತೃಪ್ತರಾಗಬೇಕೋ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಥವಾ ",
+      "tOffsetMs": 1579,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬಿಕ್ಕಟ್ಟಾಗಬೇಕೋ",
+      "tOffsetMs": 3158,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 886449,
+    "dDurationMs": 3551,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 886459,
+    "dDurationMs": 3541,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪೂರ್ಣಿಯದ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಯಾನಕತೆ",
+      "tOffsetMs": 1180,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 900590,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 900600,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಭಾರ್ತಿ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 938090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 938100,
+    "dDurationMs": 6359,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಓಹ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನೀಚ",
+      "tOffsetMs": 539,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 940449,
+    "dDurationMs": 4010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 940459,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಕುಂದ್ರು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಕಣ್ಣುಗಳು",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 999850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 999860,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಸ್ಯಶಾಸ್ತ್ರ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ತು ",
+      "tOffsetMs": 530,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಕುಂಡಲಿ",
+      "tOffsetMs": 1060,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1035190,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1035200,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1079930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1079940,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅದೇ ",
+      "acAsrConf": 208
+    }, {
+      "utf8": "ರೀತಿ",
+      "tOffsetMs": 960,
+      "acAsrConf": 218
+    } ]
+  }, {
+    "tStartMs": 1082930,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1082940,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನೈಸರ್ಗಿಕ",
+      "acAsrConf": 184
+    } ]
+  }, {
+    "tStartMs": 1135310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1135320,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಹಾನುಭಾವುಡು",
+      "acAsrConf": 184
+    } ]
+  }, {
+    "tStartMs": 1155350,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1155360,
+    "dDurationMs": 3080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸರಿ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಮ್ಮಾ",
+      "tOffsetMs": 660,
+      "acAsrConf": 222
+    } ]
+  }, {
+    "tStartMs": 1158590,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1158600,
+    "dDurationMs": 4129,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸ್ನೇಹಿತರು",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1159630,
+    "dDurationMs": 3099,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1159640,
+    "dDurationMs": 3089,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1164789,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1164799,
+    "dDurationMs": 4561,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಹೋಲಿಕೆ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1166350,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1166360,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಹೇಳು",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1169650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1169660,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ರಾಮಚಂದ್ರನ್ ",
+      "acAsrConf": 201
+    }, {
+      "utf8": "ಮಹಾನುಭವ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1185430,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1185440,
+    "dDurationMs": 5460,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಾನವೀಯತೆ ",
+      "acAsrConf": 206
+    }, {
+      "utf8": "ಎಂದರೆ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 209
+    } ]
+  }, {
+    "tStartMs": 1187930,
+    "dDurationMs": 2970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1187940,
+    "dDurationMs": 2960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಭಗವದ್ಗೀತೆ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1240370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1240380,
+    "dDurationMs": 3080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಎಲ್ಲಾ ",
+      "acAsrConf": 182
+    }, {
+      "utf8": "ರೀತಿಯಿಂದಲೂ",
+      "tOffsetMs": 960,
+      "acAsrConf": 187
+    } ]
+  }, {
+    "tStartMs": 1250200,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1250210,
+    "dDurationMs": 6550,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1252750,
+    "dDurationMs": 4010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1252760,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂಬಂಧ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1290400,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1290410,
+    "dDurationMs": 3230,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1306610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1306620,
+    "dDurationMs": 10550,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1344150,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1344160,
+    "dDurationMs": 3439,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1371770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1371780,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅಪರಿಚಿತ",
+      "acAsrConf": 183
+    } ]
+  }, {
+    "tStartMs": 1409090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1409100,
+    "dDurationMs": 4429,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅಲ್ಲಾಹ್",
+      "acAsrConf": 224
+    } ]
+  }, {
+    "tStartMs": 1410210,
+    "dDurationMs": 3319,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1410220,
+    "dDurationMs": 3309,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1418330,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1418340,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1421770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1421780,
+    "dDurationMs": 3779,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅಲಂಕಾರ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ದಿನ",
+      "tOffsetMs": 1720,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1426510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1426520,
+    "dDurationMs": 7000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇಂದು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪುರುಷರನ್ನು ",
+      "tOffsetMs": 546,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಕರ್ಷಿಸಿ, ",
+      "tOffsetMs": 1092,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆದ್ದರಿಂದ ",
+      "tOffsetMs": 1638,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನನ್ನನ್ನು ",
+      "tOffsetMs": 2184,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ರಕ್ಷಕನನ್ನಾಗಿ ",
+      "tOffsetMs": 2730,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಕೊಲ್ಲು.",
+      "tOffsetMs": 3276,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1429990,
+    "dDurationMs": 3530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1430000,
+    "dDurationMs": 6100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನಿಮಗೂ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸಮಾನವಾದನಂ ",
+      "tOffsetMs": 556,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪ್ರೀತಿ ",
+      "tOffsetMs": 1112,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಾನಾ ",
+      "tOffsetMs": 1668,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಕ್ತಿ ",
+      "tOffsetMs": 2224,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇದೆ ",
+      "tOffsetMs": 2780,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಲ್ವಾ?",
+      "tOffsetMs": 3336,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1433510,
+    "dDurationMs": 2590,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1433520,
+    "dDurationMs": 5960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಹೋದರ, ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಮ್ಮ ",
+      "tOffsetMs": 468,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಈ ",
+      "tOffsetMs": 936,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಕ್ತಿಯನ್ನು ",
+      "tOffsetMs": 1404,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಾವು ",
+      "tOffsetMs": 1872,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸ್ವೀಕರಿಸಲೇಬೇಕು.",
+      "tOffsetMs": 2340,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1436090,
+    "dDurationMs": 3390,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1436100,
+    "dDurationMs": 7620,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಕಿ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ದೇಶ್ ",
+      "tOffsetMs": 454,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸೋಮವಾರ ",
+      "tOffsetMs": 908,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಕರ್ಷಕ ",
+      "tOffsetMs": 1362,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಗೇ ",
+      "tOffsetMs": 1816,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪರಿ ",
+      "tOffsetMs": 2270,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಂದಾಶ್ ",
+      "tOffsetMs": 2724,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ತು",
+      "tOffsetMs": 3178,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1439470,
+    "dDurationMs": 4250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1439480,
+    "dDurationMs": 7900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಚೆನ್ನೈ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸೋ ",
+      "tOffsetMs": 833,
+      "acAsrConf": 189
+    }, {
+      "utf8": "ಡಿ ",
+      "tOffsetMs": 1666,
+      "acAsrConf": 189
+    }, {
+      "utf8": "ಸ್ಟೆಪ್",
+      "tOffsetMs": 2499,
+      "acAsrConf": 189
+    } ]
+  }, {
+    "tStartMs": 1443710,
+    "dDurationMs": 3670,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1443720,
+    "dDurationMs": 3660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಒಂದು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸೀಸನ್",
+      "tOffsetMs": 660,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1464590,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1464600,
+    "dDurationMs": 3180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1494909,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1494919,
+    "dDurationMs": 3240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅರ್ಥದ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅರ್ಥ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1498549,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1498559,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವಾಕ್ಯ",
+      "acAsrConf": 181
+    } ]
+  }, {
+    "tStartMs": 1543310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1543320,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪ್ರವಚನ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1574049,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1574059,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಭಗವತ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಗೀತೈಲ್ಗುಡ ",
+      "tOffsetMs": 550,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸ್ಟ್ರೋಕ್ ",
+      "tOffsetMs": 1100,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ದೇ ",
+      "tOffsetMs": 1650,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹಿಂದಿ",
+      "tOffsetMs": 2200,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1612610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1612620,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆಲ್ಬಮ್",
+      "acAsrConf": 225
+    } ]
+  }, {
+    "tStartMs": 1647730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1647740,
+    "dDurationMs": 7439,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸುಷಮತ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸುಷಮಾ ",
+      "tOffsetMs": 451,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಿಚಾರ ",
+      "tOffsetMs": 902,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬನ್ನ ",
+      "tOffsetMs": 1353,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಖೇತ್ವಾ ",
+      "tOffsetMs": 1804,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನ ",
+      "tOffsetMs": 2255,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಿಪರೀತ ",
+      "tOffsetMs": 2706,
+      "acAsrConf": 226
+    }, {
+      "utf8": "॥",
+      "tOffsetMs": 3157,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1651870,
+    "dDurationMs": 3309,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1651880,
+    "dDurationMs": 8380,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂಕ್ಷಿಪ್ತ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಾಷಣಕಾರರು ",
+      "tOffsetMs": 793,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇದೇ ",
+      "tOffsetMs": 1586,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ರೀತಿಯ",
+      "tOffsetMs": 2379,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1655169,
+    "dDurationMs": 5091,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1655179,
+    "dDurationMs": 5081,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವಿದ್ಯಾರ್ಥಿ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅರ್ಥ ",
+      "tOffsetMs": 1040,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಾಕ್ಯ",
+      "tOffsetMs": 2080,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1670380,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1670390,
+    "dDurationMs": 3169,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1684460,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1684470,
+    "dDurationMs": 3079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1705080,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1705090,
+    "dDurationMs": 3019,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1718390,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1718400,
+    "dDurationMs": 6240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆನಂದ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಗವದ್ಗೀತೆಯ ",
+      "tOffsetMs": 1240,
+      "acAsrConf": 204
+    }, {
+      "utf8": "ಅಧ್ಯಾಯಗಳನ್ನು ",
+      "tOffsetMs": 2480,
+      "acAsrConf": 204
+    }, {
+      "utf8": "ದಾಖಲಿಸಿದರು.",
+      "tOffsetMs": 3720,
+      "acAsrConf": 204
+    } ]
+  }, {
+    "tStartMs": 1722470,
+    "dDurationMs": 2170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1722480,
+    "dDurationMs": 4520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆಂತರಿಕ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಾಗಶಃ ",
+      "tOffsetMs": 510,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪಕ್ಷಪಾತದ ",
+      "tOffsetMs": 1020,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನೋಟವನ್ನು ",
+      "tOffsetMs": 1530,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ತೆಗೆದುಹಾಕಿ",
+      "tOffsetMs": 2040,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1724630,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1724640,
+    "dDurationMs": 2360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಭರತ್",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1728549,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1728559,
+    "dDurationMs": 5220,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆಭರಣ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1730230,
+    "dDurationMs": 3549,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1730240,
+    "dDurationMs": 3539,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ತವನ ",
+      "acAsrConf": 221
+    }, {
+      "utf8": "ಮಂತ್ರವಿಲ್ಲದೆ",
+      "tOffsetMs": 1299,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1739390,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1739400,
+    "dDurationMs": 2899,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂಶೋಧನೆ",
+      "acAsrConf": 217
+    } ]
+  }, {
+    "tStartMs": 1797610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1797620,
+    "dDurationMs": 6159,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪ್ರಾಯೋಗಿಕವಾಗಿ ",
+      "acAsrConf": 185
+    }, {
+      "utf8": "ಮೊದಲ ",
+      "tOffsetMs": 719,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಿರ್ಣಾಯಕ ",
+      "tOffsetMs": 1438,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಂಶ",
+      "tOffsetMs": 2157,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1800769,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1800779,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇತಿಹಾಸ",
+      "acAsrConf": 187
+    } ]
+  }, {
+    "tStartMs": 1814889,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1814899,
+    "dDurationMs": 3241,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಗುರುತ್ವಾಕರ್ಷಣ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಶಕ್ತಿ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1818610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1818620,
+    "dDurationMs": 3240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಗುರುತ್ವಾಕರ್ಷಣ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಶಕ್ತಿ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1858220,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1858230,
+    "dDurationMs": 6619,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1888850,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1888860,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂಶೋಧನೆ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1942660,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1942670,
+    "dDurationMs": 5190,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1945490,
+    "dDurationMs": 2370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1945500,
+    "dDurationMs": 5899,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇದಕ್ಕೆ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಿದ್ಯಾರ್ಥಿಗಳು ",
+      "tOffsetMs": 720,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಕಾರಣ",
+      "tOffsetMs": 1440,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1947850,
+    "dDurationMs": 3549,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1947860,
+    "dDurationMs": 3539,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸರ್ನಾಂಡೆ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನೇತೃತ್ವದಲ್ಲಿ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 1960380,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1960390,
+    "dDurationMs": 3049,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 1991269,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 1991279,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಬುದ್ಧಿಮತ್ತೆ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2027830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2027840,
+    "dDurationMs": 3360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಲೋಕಗಳ ",
+      "acAsrConf": 190
+    }, {
+      "utf8": "ಅಲ್ಲಾಹನು",
+      "tOffsetMs": 1120,
+      "acAsrConf": 190
+    } ]
+  }, {
+    "tStartMs": 2049349,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2049359,
+    "dDurationMs": 5401,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಜ್ಯೋತಿರ್ಲಿಂಗ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2051180,
+    "dDurationMs": 3580,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2051190,
+    "dDurationMs": 3570,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2084129,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2084139,
+    "dDurationMs": 5070,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2096810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2096820,
+    "dDurationMs": 4940,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆದರೆ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಿರ್ಣಾಯಕ ",
+      "tOffsetMs": 860,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪ್ರಾಯೋಗಿಕ ",
+      "tOffsetMs": 1720,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬಂದಾ",
+      "tOffsetMs": 2580,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2115010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2115020,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಡಿಫರೆನ್ಸ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನೈಟ್",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2128860,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2128870,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2172109,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2172119,
+    "dDurationMs": 4701,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಡಿ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪೇಪರ್ ",
+      "tOffsetMs": 540,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬಾಸ್ಕೆಟ್ ",
+      "tOffsetMs": 1080,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪೇಪರ್ ",
+      "tOffsetMs": 1620,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹರಿಯಾಣದಲ್ಲಿ",
+      "tOffsetMs": 2160,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2190290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2190300,
+    "dDurationMs": 3159,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2212450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2212460,
+    "dDurationMs": 3079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2249510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2249520,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಕೆಲವು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ತುಣುಕುಗಳು ",
+      "tOffsetMs": 575,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವೇಶ್ಯೆಯರನ್ನು ",
+      "tOffsetMs": 1150,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಭ್ಯಾಸ ",
+      "tOffsetMs": 1725,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮಾಡುತ್ತವೆ",
+      "tOffsetMs": 2300,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2255109,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2255119,
+    "dDurationMs": 3541,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಬಿಟ್ಟು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಭ್ಯಾಸ ",
+      "tOffsetMs": 500,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮಾಡಿ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2284760,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2284770,
+    "dDurationMs": 4470,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2286230,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2286240,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆಟಗಳು",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2293500,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2293510,
+    "dDurationMs": 3069,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2315670,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2315680,
+    "dDurationMs": 3030,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2332280,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2332290,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2335450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2335460,
+    "dDurationMs": 3420,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನಾಳೆ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ರಜೆ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2343790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2343800,
+    "dDurationMs": 6420,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇಲ್ಲ, ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇದು ",
+      "tOffsetMs": 537,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನನ್ನ ",
+      "tOffsetMs": 1074,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭರವಸೆ, ",
+      "tOffsetMs": 1611,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಸ್ಸಾಂನ ",
+      "tOffsetMs": 2148,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸಂಯಮವನ್ನು ",
+      "tOffsetMs": 2685,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸ್ವೀಕರಿಸಿ, ",
+      "tOffsetMs": 3222,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮಹಾಬಾಹು.",
+      "tOffsetMs": 3759,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2348450,
+    "dDurationMs": 1770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2348460,
+    "dDurationMs": 6379,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಧನಿಗ್ರಹ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2350210,
+    "dDurationMs": 4629,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2350220,
+    "dDurationMs": 8700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಈ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ದೇವಾಲಯವು ",
+      "tOffsetMs": 519,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಾರತದ ",
+      "tOffsetMs": 1038,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪಠಾಣ್‌ನಲ್ಲಿದೆ ",
+      "tOffsetMs": 1557,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮತ್ತು ",
+      "tOffsetMs": 2076,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇನ್ನೂ ",
+      "tOffsetMs": 2595,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇಲ್ಲಿಗೆ ",
+      "tOffsetMs": 3114,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬರುತ್ತದೆ.",
+      "tOffsetMs": 3633,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2354829,
+    "dDurationMs": 4091,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2354839,
+    "dDurationMs": 4081,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಾನಸ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸೂರ್ಯ ",
+      "tOffsetMs": 653,
+      "acAsrConf": 226
+    }, {
+      "utf8": "12 ",
+      "tOffsetMs": 1306,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ದಿನಗಳು",
+      "tOffsetMs": 1959,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2359390,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2359400,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಕಾಡ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಜಿಲ್ಲೆ ",
+      "tOffsetMs": 730,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಲ್ ",
+      "tOffsetMs": 1460,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹನುಮಾನ್ ",
+      "tOffsetMs": 2190,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಾರಾಯಣ",
+      "tOffsetMs": 2920,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2370829,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2370839,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಳೆ",
+      "acAsrConf": 204
+    } ]
+  }, {
+    "tStartMs": 2382730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2382740,
+    "dDurationMs": 3240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಕರಣ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅರ್ಜುನ್",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2389890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2389900,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2410630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2410640,
+    "dDurationMs": 3420,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಉಜನ್ ",
+      "acAsrConf": 198
+    }, {
+      "utf8": "ಮಲಿಕ್ ",
+      "tOffsetMs": 560,
+      "acAsrConf": 198
+    }, {
+      "utf8": "ಸಾಥಿಯಾ",
+      "tOffsetMs": 1120,
+      "acAsrConf": 198
+    } ]
+  }, {
+    "tStartMs": 2421800,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2421810,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2474150,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2474160,
+    "dDurationMs": 3679,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂಖ್ಯೆ ",
+      "acAsrConf": 219
+    }, {
+      "utf8": "ಸಾಧನಾ ",
+      "tOffsetMs": 630,
+      "acAsrConf": 225
+    }, {
+      "utf8": "ಅನುಕ್ರಮ",
+      "tOffsetMs": 1260,
+      "acAsrConf": 225
+    } ]
+  }, {
+    "tStartMs": 2483030,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2483040,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸೊಸೆಯ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2489050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2489060,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸುಸ್ಥಿರ ",
+      "acAsrConf": 212
+    }, {
+      "utf8": "ಪ್ರವಾಸೋದ್ಯಮ ",
+      "tOffsetMs": 769,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಿರೀಕ್ಷೆ",
+      "tOffsetMs": 1538,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2494490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2494500,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅಂಶ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2555810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2555820,
+    "dDurationMs": 3560,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಕುರಾನ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಿವಂತ್ ",
+      "tOffsetMs": 690,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಿಶ್ವಕರ್ಮ",
+      "tOffsetMs": 1380,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2559589,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2559599,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂಶೋಧನೆ",
+      "acAsrConf": 207
+    } ]
+  }, {
+    "tStartMs": 2587690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2587700,
+    "dDurationMs": 5580,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಾರ್ಕ್ಸ್ ",
+      "acAsrConf": 187
+    }, {
+      "utf8": "ಬರ್ತ್ ",
+      "tOffsetMs": 590,
+      "acAsrConf": 188
+    }, {
+      "utf8": "ರೆಪಾಲಾ",
+      "tOffsetMs": 1180,
+      "acAsrConf": 188
+    } ]
+  }, {
+    "tStartMs": 2590670,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2590680,
+    "dDurationMs": 2600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಾತ್ರ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2641790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2641800,
+    "dDurationMs": 4940,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇದೆ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2642829,
+    "dDurationMs": 3911,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2642839,
+    "dDurationMs": 3901,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅನುಭವ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಎಂಬುದು ",
+      "tOffsetMs": 553,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹೊಸ ",
+      "tOffsetMs": 1106,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹೆಸರು.",
+      "tOffsetMs": 1659,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2646960,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2646970,
+    "dDurationMs": 6369,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2649970,
+    "dDurationMs": 3369,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2649980,
+    "dDurationMs": 3359,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅನುಷ್ಕಾ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2658430,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2658440,
+    "dDurationMs": 3039,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2714329,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2714339,
+    "dDurationMs": 4161,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನಿಮ್ಮ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅನುಷ್ಕಾ ",
+      "tOffsetMs": 580,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಗಿದ್ದರೆ",
+      "tOffsetMs": 1160,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2722750,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2722760,
+    "dDurationMs": 6760,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಗೀತಾ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಿದ್ಯಾರ್ಥಿ ",
+      "tOffsetMs": 799,
+      "acAsrConf": 225
+    }, {
+      "utf8": "ಗಂಟಿ",
+      "tOffsetMs": 1598,
+      "acAsrConf": 225
+    } ]
+  }, {
+    "tStartMs": 2726510,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2726520,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆಚರಣೆಗಳು",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2753589,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2753599,
+    "dDurationMs": 3361,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮೊದಲಿನವರ ",
+      "acAsrConf": 187
+    }, {
+      "utf8": "ವಾಕ್ಯ",
+      "tOffsetMs": 1240,
+      "acAsrConf": 223
+    } ]
+  }, {
+    "tStartMs": 2761830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2761840,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2785550,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2785560,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2809670,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2809680,
+    "dDurationMs": 3540,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವ್ಯಕ್ತಿ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹಾಗೆ",
+      "tOffsetMs": 540,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2847030,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2847040,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 2868650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2868660,
+    "dDurationMs": 6600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಈ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಲೋಚನೆಗಳು ",
+      "tOffsetMs": 760,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಯೌವ್ವನದ ",
+      "tOffsetMs": 1520,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮತ್ತು ",
+      "tOffsetMs": 2280,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಕತ್ತಲೆಯ ",
+      "tOffsetMs": 3040,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅನುಭವಕ್ಕೆ ",
+      "tOffsetMs": 3800,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅರ್ಥಪೂರ್ಣವಾಗಿವೆ.",
+      "tOffsetMs": 4560,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2873450,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2873460,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಬಂದಾ ",
+      "acAsrConf": 187
+    }, {
+      "utf8": "ಬನಾನಾಸ್",
+      "tOffsetMs": 180,
+      "acAsrConf": 186
+    } ]
+  }, {
+    "tStartMs": 2875250,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2875260,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ದುರ್ಗಾ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2884630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2884640,
+    "dDurationMs": 3360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅವತಾರ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಶರ್ಮಾ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2959569,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2959579,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಇಂಪ್ಲಿಮೆಂಟ್",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2965329,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2965339,
+    "dDurationMs": 5881,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವಿಜ್ಞಾನವೇ ",
+      "acAsrConf": 180
+    }, {
+      "utf8": "ದಾರಿ, ",
+      "tOffsetMs": 813,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅದು ",
+      "tOffsetMs": 1626,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪ್ರತಿಭೆ.",
+      "tOffsetMs": 2439,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2969450,
+    "dDurationMs": 1770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2969460,
+    "dDurationMs": 5240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅನನ್ಯಾ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 2971210,
+    "dDurationMs": 3490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2971220,
+    "dDurationMs": 3480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಭಾವನೆ ",
+      "acAsrConf": 217
+    }, {
+      "utf8": "ಎಂದರೆ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 198
+    } ]
+  }, {
+    "tStartMs": 3007090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3007100,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3015230,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3015240,
+    "dDurationMs": 3280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3019370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3019380,
+    "dDurationMs": 3840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪಾರಾಯಣ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮಾತ್ರ",
+      "tOffsetMs": 840,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3033710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3033720,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪಾರ್ವತಿ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3052490,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3052500,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆಚಾರ್ಯ",
+      "acAsrConf": 186
+    } ]
+  }, {
+    "tStartMs": 3098890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3098900,
+    "dDurationMs": 8620,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮಾನಸಣ್ಣ ",
+      "acAsrConf": 224
+    }, {
+      "utf8": "ಭಾಗವತ್ ",
+      "tOffsetMs": 829,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಡ್ರೈನ್",
+      "tOffsetMs": 1658,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3102370,
+    "dDurationMs": 5150,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3102380,
+    "dDurationMs": 7860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನೀವು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಯಾವುದೇ ",
+      "tOffsetMs": 632,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಯವಿಲ್ಲದೆ ",
+      "tOffsetMs": 1264,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮಾಧವನ ",
+      "tOffsetMs": 1896,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹೆಸರನ್ನು ",
+      "tOffsetMs": 2528,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಜಪಿಸುತ್ತೀರಿ.",
+      "tOffsetMs": 3160,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3107510,
+    "dDurationMs": 2730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3107520,
+    "dDurationMs": 2720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ನಿರ್ಣಾಯಕ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3110349,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3110359,
+    "dDurationMs": 4621,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪಾಪಾ ",
+      "acAsrConf": 218
+    }, {
+      "utf8": "ಭಾಗವತ ",
+      "tOffsetMs": 1160,
+      "acAsrConf": 218
+    }, {
+      "utf8": "ಗೀತಾ",
+      "tOffsetMs": 2320,
+      "acAsrConf": 218
+    } ]
+  }, {
+    "tStartMs": 3115250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3115260,
+    "dDurationMs": 2839,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ರಾಮಾಯಣ",
+      "acAsrConf": 186
+    } ]
+  }, {
+    "tStartMs": 3124630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3124640,
+    "dDurationMs": 4860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅಗನ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಭಾಯ್ ",
+      "tOffsetMs": 640,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅವರ ",
+      "tOffsetMs": 1280,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಗೀತಾ ",
+      "tOffsetMs": 1920,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಶ್ಲೋಕ",
+      "tOffsetMs": 2560,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3132349,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3132359,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಗೀತಾ ",
+      "acAsrConf": 192
+    }, {
+      "utf8": "ಶ್ಲೋಕ ",
+      "tOffsetMs": 375,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಿಮ್ಮ ",
+      "tOffsetMs": 750,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ತಲೆಯ ",
+      "tOffsetMs": 1125,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮೇಲಿದ್ದರೆ",
+      "tOffsetMs": 1500,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3187690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3187700,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂಶೋಧನೆಗಾಗಿ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3228740,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3228750,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3252430,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3252440,
+    "dDurationMs": 3179,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಡಾಕ್ಟರ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಟ್ರ್ಯಾಕ್ಟರ್",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3305690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3305700,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆಗಸ್ಟ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ತಿಂಗಳು ",
+      "tOffsetMs": 866,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಗೀತಾ ",
+      "tOffsetMs": 1732,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪಠಣವಾಗಿದೆ.",
+      "tOffsetMs": 2598,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3317970,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3317980,
+    "dDurationMs": 3090,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3326290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3326300,
+    "dDurationMs": 5279,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಚಂದನ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸಿಯಾ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3328329,
+    "dDurationMs": 3250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3328339,
+    "dDurationMs": 3240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅವರು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹೇಳುತ್ತಾರೆ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3335890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3335900,
+    "dDurationMs": 3540,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಧ್ವನಿ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಇಲ್ಲ",
+      "tOffsetMs": 1179,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3352390,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3352400,
+    "dDurationMs": 3480,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪೂರ್ವಿಕರ ",
+      "acAsrConf": 191
+    }, {
+      "utf8": "ಮೂರ್ತಿ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 191
+    } ]
+  }, {
+    "tStartMs": 3396710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3396720,
+    "dDurationMs": 6200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವಿಚಾರಣೆ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3398109,
+    "dDurationMs": 4811,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3398119,
+    "dDurationMs": 4801,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮನ್ನಾ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಡ್ಯಾನ್ಸ್ ",
+      "tOffsetMs": 1190,
+      "acAsrConf": 189
+    }, {
+      "utf8": "ಬಾತ್",
+      "tOffsetMs": 2380,
+      "acAsrConf": 189
+    } ]
+  }, {
+    "tStartMs": 3410750,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3410760,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಗುಪ್ತಚರ",
+      "acAsrConf": 183
+    } ]
+  }, {
+    "tStartMs": 3448120,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3448130,
+    "dDurationMs": 3039,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3457750,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3457760,
+    "dDurationMs": 3069,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3482020,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3482030,
+    "dDurationMs": 3009,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3487150,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3487160,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸತ್ಯಂ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಸತ್ಯಂ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3516820,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3516830,
+    "dDurationMs": 6129,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3532690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3532700,
+    "dDurationMs": 6139,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಗಾರ್ಗಿ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಯಗ್ನಿವಾಲ್ ",
+      "tOffsetMs": 1100,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಕಮರ್ಷಿಯಲ್",
+      "tOffsetMs": 2200,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3535770,
+    "dDurationMs": 3069,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3535780,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3559410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3559420,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3604210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3604220,
+    "dDurationMs": 7379,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಶ್ರದ್ಧಾ ",
+      "acAsrConf": 183
+    }, {
+      "utf8": "ಅಥವ ",
+      "tOffsetMs": 685,
+      "acAsrConf": 198
+    }, {
+      "utf8": "ಪ್ರೌಢ ",
+      "tOffsetMs": 1370,
+      "acAsrConf": 198
+    }, {
+      "utf8": "ವಿಧಾನತೇಡ್ ",
+      "tOffsetMs": 2055,
+      "acAsrConf": 198
+    }, {
+      "utf8": "ಬೋಧು",
+      "tOffsetMs": 2740,
+      "acAsrConf": 198
+    } ]
+  }, {
+    "tStartMs": 3608510,
+    "dDurationMs": 3089,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3608520,
+    "dDurationMs": 3079,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪಠ್ಯ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಾಕ್ಯ",
+      "tOffsetMs": 839,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3624650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3624660,
+    "dDurationMs": 3059,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3651370,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3651380,
+    "dDurationMs": 4660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಈರ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಭಿಪ್ರಯ್ ",
+      "tOffsetMs": 553,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹಾಡಿನ ",
+      "tOffsetMs": 1106,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ವಿಮರ್ಶೆ",
+      "tOffsetMs": 1659,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3696480,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3696490,
+    "dDurationMs": 3070,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3713530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3713540,
+    "dDurationMs": 6180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವಿಷಯ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆವಿಷ್ಕಾರಕ, ",
+      "tOffsetMs": 644,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಚಿಂತನ್ ",
+      "tOffsetMs": 1288,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ತಕ್ ",
+      "tOffsetMs": 1932,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಹಿಂದಿ ",
+      "tOffsetMs": 2576,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನೋಡಿ",
+      "tOffsetMs": 3220,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3717470,
+    "dDurationMs": 2250,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3717480,
+    "dDurationMs": 2240,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅದನ್ನು ಹೊರತೆಗೆಯಿರಿ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3773150,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3773160,
+    "dDurationMs": 7580,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸರಿ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಪಠ್ಯ ",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಚಾನಲ್",
+      "tOffsetMs": 1800,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3777289,
+    "dDurationMs": 3451,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3777299,
+    "dDurationMs": 3441,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಗುಪ್ತಚರ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಕೆಲಸ",
+      "tOffsetMs": 721,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3801730,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3801740,
+    "dDurationMs": 3359,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವ್ಯಾಪಾರ ",
+      "acAsrConf": 191
+    }, {
+      "utf8": "ಮಾಡಿ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 191
+    } ]
+  }, {
+    "tStartMs": 3840700,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3840710,
+    "dDurationMs": 3070,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[ಸಂಗೀತ]"
+    } ]
+  }, {
+    "tStartMs": 3852770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3852780,
+    "dDurationMs": 3019,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅದು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಬೆಳೆಯಲು ",
+      "tOffsetMs": 279,
+      "acAsrConf": 185
+    }, {
+      "utf8": "ಪ್ರಾರಂಭಿಸಿದ ",
+      "tOffsetMs": 558,
+      "acAsrConf": 185
+    }, {
+      "utf8": "ತಕ್ಷಣ",
+      "tOffsetMs": 837,
+      "acAsrConf": 185
+    } ]
+  }, {
+    "tStartMs": 3861910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3861920,
+    "dDurationMs": 5080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಕೆಟ್ಟ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಟಿ ",
+      "tOffsetMs": 1040,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಮಂತ್ರ",
+      "tOffsetMs": 2080,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3889210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3889220,
+    "dDurationMs": 3660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವಿಶೇಷವಾಗಿ ",
+      "acAsrConf": 203
+    }, {
+      "utf8": "ಭಗವದ್ಗೀತೆ",
+      "tOffsetMs": 1480,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3920870,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3920880,
+    "dDurationMs": 7160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸ್ಟಾಂಜಾ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಕೋರ್ಟ್ ",
+      "tOffsetMs": 959,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಭರಣವಾಗಲಿ",
+      "tOffsetMs": 1918,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3925030,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3925040,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ವಾಕ್ಯ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3934630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3934640,
+    "dDurationMs": 3540,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಆ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಆಭರಣ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3938289,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3938299,
+    "dDurationMs": 4201,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಸಂತೋಷವು ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ನಮಗೆ ",
+      "tOffsetMs": 980,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಗುರುತ್ವಾಕರ್ಷಣೆಯಾಗಿದ್ದರೆ",
+      "tOffsetMs": 1960,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3940309,
+    "dDurationMs": 2191,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3940319,
+    "dDurationMs": 2181,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಪ್ರಧಾನ ಮಂತ್ರಿ",
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 3958690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3958700,
+    "dDurationMs": 3540,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಅಲಂಕಾರ್ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಅಥವಾ ",
+      "tOffsetMs": 679,
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಉರ್ದು",
+      "tOffsetMs": 1358,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 4013470,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 4013480,
+    "dDurationMs": 3180,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ಮುಂದಿನ ",
+      "acAsrConf": 226
+    }, {
+      "utf8": "ಧರ್ಮೋಪದೇಶ",
+      "tOffsetMs": 1000,
+      "acAsrConf": 226
+    } ]
+  } ]
+}
